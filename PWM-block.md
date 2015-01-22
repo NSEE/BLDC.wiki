@@ -7,3 +7,4 @@ Duty_Cycle: Numerical value which varies from 0 to 1 and determines the percenta
 ##Output
 PWM: The PWM signal.
 ##Notes
+The user is responsible for specifying a sensible step size. The best results were obtained with the use of a variable step solver with zero-crossing detection turned on.
