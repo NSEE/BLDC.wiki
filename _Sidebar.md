@@ -1,6 +1,5 @@
-This is a custom sidebar...
-
 Libraries:
  
+- [BLDC library](https://github.com/JulianoLagana/BLDC/wiki/BLDC-Library)
 - [Encoder library](https://github.com/JulianoLagana/BLDC/wiki/Encoder-library)
-- Other libraries
+- [Tools library](https://github.com/JulianoLagana/BLDC/wiki/Tools-library)
