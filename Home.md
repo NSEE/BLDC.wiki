@@ -1,6 +1,6 @@
 # Welcome
 
-Welcome to the BLDC wiki! The goal of this project is to develop a realistic MATLAB Brushless Direct Current Motor simulator. Here you'll find all the information necessary to use the simulator and all the other accompanying libraries. 
+Welcome to the BLDC wiki! The goal of this project is to develop a realistic Simulink Brushless Direct Current Motor simulator. Here you'll find all the information necessary to use the simulator and all the other accompanying libraries. 
 
 ## Libraries provided
 So far the project has been divided among MATLAB libraries, they are:
