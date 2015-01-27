@@ -1,7 +1,7 @@
 # Encoder (HALL) block
 
 ## Description
-This block (m-function) implements the algorithm that estimates the BLDC angular position based on its HALL sensor's measurements.
+Implements the algorithm that estimates the BLDC angular position based on its HALL sensor's measurements.
 
 ## Parameters and ports
 
