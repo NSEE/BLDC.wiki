@@ -20,6 +20,6 @@ _Velocidade_: The estimated angular velocity, in degrees/second.
 
 ## Examples
 
-###[Example 1]
+###[Example 1](https://github.com/JulianoLagana/BLDC/blob/master/Examples/Metodo_M_block/metodoM1.slx)
 Estimates the angular velocity of the BLDC given an arbitrary trajectory. It is necessary to convert the _Theta_m_ output of the BLDC from radians to degrees and the _w_m_ output from radians/s to degrees/s to correctly compare the estimated velocity with the real one.
 ## Additional information
