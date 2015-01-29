@@ -1,4 +1,4 @@
-# BLDC li
+# BLDC library
 This library contains the BLDC simulator and all its variations.
 
 ## Simulator
