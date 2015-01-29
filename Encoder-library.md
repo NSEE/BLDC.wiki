@@ -1,6 +1,6 @@
 # Encoder library
 
-This library has all the blocks related to position measurement and encoder-based velocity estimation.
+This library contains all the blocks related to position measurement and encoder-based velocity estimation.
 
 ## Position Measurement
 - [Encoder block](https://github.com/JulianoLagana/BLDC/wiki/Encoder-block)
