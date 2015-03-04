@@ -13,7 +13,7 @@ Simulates a brushless direct-current motor.
 - _Número de pólos_: Number of poles of the motor.
 - _Constante de torque_: The motor's [Torque constant](http://en.wikipedia.org/wiki/Motor_constants#Motor_constant). [N.m/A]
 - _Constante de força eletromotriz_: The motor's [Back-emf constant](http://en.wikipedia.org/wiki/Motor_constants). [V.s]
-- _Constante de atrito viscoso_: Viscous friction constant.
+- _Constante de atrito viscoso_: Viscous friction's constant.
 
 ### Inputs
 - _Va_: Voltage in phase a of the motor. [Volts]
