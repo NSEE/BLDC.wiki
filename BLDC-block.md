@@ -54,3 +54,5 @@ This example demonstrates how to correctly display all of the BLDC's outputs.
 
 
 ## Additional information
+
+Example of a valid back-emf lookup table parameter: `backemfa = [linspace(0,360,200)' sin(linspace(0,360,200)')];`
