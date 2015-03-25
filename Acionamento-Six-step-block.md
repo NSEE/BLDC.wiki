@@ -1,7 +1,7 @@
-# BLDC (block commutation) block
+# Acionamento six-step block
 
 ## Description
-Implements the algorithm for [block-commutation](https://www.youtube.com/watch?v=Xlc6Y6wo9is) (also known as six-step commutation) of the BLDC.
+Implements the algorithm for six-step commutation (also knows as [block-commutation](https://www.youtube.com/watch?v=Xlc6Y6wo9is)) of the BLDC.
 
 ## Parameters and ports
 
