@@ -10,11 +10,14 @@ No parameters.
 
 ###Inputs
 _x_a_: Component 'a' of the vector in abc coordinates to be transformed.
+
 _x_b_: Component 'b' of the vector in abc coordinates to be transformed.
+
 _x_c_: Component 'c' of the vector in abc coordinates to be transformed.
 
 ###Outputs
 _x_alpha_: Component alpha of the transformed vector in alpha beta coordinates.
+
 _x_beta_: Component beta of the transformed vector in alpha beta coordinates.
 
 ## Examples
