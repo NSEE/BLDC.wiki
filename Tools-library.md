@@ -4,3 +4,4 @@ This library contains all of the tools and auxiliary blocks used when testing th
 
 ## Tools
 - [PWM](https://github.com/JulianoLagana/BLDC/wiki/PWM-block)
+- [Clarke Transformation blck](https://github.com/NSEE/BLDC-Simulador/wiki/Clarke-Transformation-block)
