@@ -19,19 +19,13 @@ Simulates a brushless direct-current motor.
 - _Lookup table da back-emf fase c_: A nx2 matrix which specifies the desired back-emf shape for the c phase of the motor. The first column of the matrix represents the angle in degrees (must start at 0, be monotonically incresing and end at 360); the second column is the value 'fc' for that angle, in the equation: 'ec = fc(theta)\*Ke\*Wm/2', where 'ec' is the back-emf in phase c, 'Ke' is the motor's Back-emf constant and 'Wm' is the motor's angular velocity.
 
 ### Inputs
-- _Va_: Voltage in phase a of the motor. [Volts]
-
-- _Vb_: Voltage in phase b of the motor. [Volts]
-
-- _Vc_: Voltage in phase c of the motor. [Volts]
-
+- _Vab_: Voltage between phases 'a' and 'b' of the motor. [Volts]
+- _Vbc_: Voltage between phases 'b' and 'c' of the motor. [Volts]
 - _Tl_: Load torque applied on the shaft of the motor. [N.m]
 
 ### Outputs
 - _Theta_m_: Angular position of the rotor [radians]
-
 - _w_m_: Angular velocity of the rotor [radians/second]
-
 - _internal_: Vector of other internal variables of the simulator:
   - _Correntes_: Vector [3x1] of the currents in all phases:
     - _i_a_: Current in phase a. [A]
