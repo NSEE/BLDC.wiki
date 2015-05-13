@@ -1,4 +1,4 @@
-# Clarke Transformation Block
+# Park Transformation Block
 
 ## Description
 This block performs a Park Transformation to a vector in ABC coordinates, outputting the corresponding vector in dq coordinates
