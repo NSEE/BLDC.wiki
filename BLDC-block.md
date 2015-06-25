@@ -14,6 +14,8 @@ Simulates a brushless direct-current motor.
 - _Constante de torque_: The motor's [Torque constant](http://en.wikipedia.org/wiki/Motor_constants#Motor_constant). [N.m/A]
 - _Constante de força eletromotriz_: The motor's [Back-emf constant](http://en.wikipedia.org/wiki/Motor_constants). [V.s]
 - _Constante de atrito viscoso_: Viscous friction's constant.
+- _Força máxima de atrito estático_: Determines the maximum torque that static friction may assume. [N.m] 
+- _Força de atrito dinâmico_: Determines the value of the dynamic friction. [N.m]
 - _Lookup table da back-emf fase a_: A nx2 matrix which specifies the desired back-emf shape for the a phase of the motor. The first column of the matrix represents the angle in degrees (must start at 0, be monotonically incresing and end at 360); the second column is the value 'fa' for that angle, in the equation: 'ea = fa(theta)\*Ke\*Wm/2', where 'ea' is the back-emf in phase a, 'Ke' is the motor's Back-emf constant and 'Wm' is the motor's angular velocity.
 - _Lookup table da back-emf fase b_: A nx2 matrix which specifies the desired back-emf shape for the b phase of the motor. The first column of the matrix represents the angle in degrees (must start at 0, be monotonically incresing and end at 360); the second column is the value 'fb' for that angle, in the equation: 'eb = fb(theta)\*Ke\*Wm/2', where 'eb' is the back-emf in phase b, 'Ke' is the motor's Back-emf constant and 'Wm' is the motor's angular velocity.
 - _Lookup table da back-emf fase c_: A nx2 matrix which specifies the desired back-emf shape for the c phase of the motor. The first column of the matrix represents the angle in degrees (must start at 0, be monotonically incresing and end at 360); the second column is the value 'fc' for that angle, in the equation: 'ec = fc(theta)\*Ke\*Wm/2', where 'ec' is the back-emf in phase c, 'Ke' is the motor's Back-emf constant and 'Wm' is the motor's angular velocity.
@@ -40,6 +42,7 @@ Simulates a brushless direct-current motor.
     - _e_b_: Back-emf in phase b. [V]
     - _e_c_: Back-emf in phase c. [V]
   - _Torque Total_: Total torque, due to all phases together (_T_a_ + _T_b_ + _T_c_). [N.m]
+  - _Torque de atrito_: Friction torque acting on the rotor due to Coulomb friction [N.m]
 
 ## Examples
 
@@ -49,6 +52,6 @@ This example demonstrates how to correctly display all of the BLDC's outputs.
 
 ## Additional information
 
-- The angle convention (where the rotor is located in relation to the coils a, b and c when the angular position is zero) is implicitly defined by the back-emfs. If the default trapezoidal back-emf waveform is used (instead of a user-defined one), the angle convention is that when the angular position is zero, the rotor is perpendicular to the 'a' coil, with its south pole close to the 'b' coil).
+- The angle convention (where the rotor is located relative to the coils a, b and c when the angular position is zero) is implicitly defined by the back-emfs. If the default trapezoidal back-emf waveform is used (instead of a user-defined one), the angle convention is that when the angular position is zero, the rotor is perpendicular to the 'a' coil, with its south pole close to the 'b' coil).
 
 - Example of a valid back-emf lookup table parameter: `backemfa = [linspace(0,360,200)' sin(linspace(0,360,200)')];`
