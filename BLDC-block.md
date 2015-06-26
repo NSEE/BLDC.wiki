@@ -51,6 +51,7 @@ This example demonstrates how to correctly display all of the BLDC's outputs.
 
 
 ## Additional information
+- Since the addition of Coulomb's friction, this block does not support fixed-step solvers. If a fixed-step solver is chosen, undefined behavior may occur.
 
 - The angle convention (where the rotor is located relative to the coils a, b and c when the angular position is zero) is implicitly defined by the back-emfs. If the default trapezoidal back-emf waveform is used (instead of a user-defined one), the angle convention is that when the angular position is zero, the rotor is perpendicular to the 'a' coil, with its south pole close to the 'b' coil).
 
