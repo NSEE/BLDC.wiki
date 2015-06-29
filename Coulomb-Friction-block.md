@@ -19,4 +19,4 @@ This block outputs the friction in a given motor according to the [Coulomb model
 - _to_reset_: This port should be connected to the 'reset'of the integrator which outputs the motor's angular velocity.
 
 ###Additional information
-- The simulation must use a variable-step solver for the correct operation of this block.
+- The simulation must use a variable-step solver for the correct operation of this block. Attempting to use a fixed-step solver will generate an error.
