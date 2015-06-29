@@ -1,7 +1,7 @@
 # Coulomb Friction Block
 
 ## Description
-This block outputs the friction in a given motor according to the [Coulomb model of friction](http://mech.subwiki.org/wiki/Coulomb_model_of_friction) ([Source 2](https://en.wikipedia.org/wiki/Coulomb_damping)).
+This block outputs the friction in a given motor according to the [Coulomb model of friction](http://mech.subwiki.org/wiki/Coulomb_model_of_friction) ([Source 2](https://en.wikipedia.org/wiki/Coulomb_damping)). The implementation of this block is based in [this Matlab example](http://www.mathworks.com/help/simulink/examples/friction-model-with-hard-stops.html).
 
 ##Parameters and ports
 
