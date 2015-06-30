@@ -23,7 +23,7 @@ Simulates a brushless direct-current motor.
 ### Inputs
 - _Vab_: Voltage between phases 'a' and 'b' of the motor. [Volts]
 - _Vbc_: Voltage between phases 'b' and 'c' of the motor. [Volts]
-- _Tl_: Load torque applied on the shaft of the motor. [N.m]
+- _Tl_: Load torque applied to the shaft of the motor. [N.m]
 
 ### Outputs
 - _theta_m_: Angular position of the rotor [radians]
