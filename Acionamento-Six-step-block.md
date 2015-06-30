@@ -16,7 +16,7 @@ Implements the algorithm for six-step commutation (also knows as [block-commutat
 - Va: Voltage to be applied to the motor's phase 'a'. [V]
 - Vb: Voltage to be applied to the motor's phase 'b'. [V]
 - Vc: Voltage to be applied to the motor's phase 'c'. [V]
-- Hall: 3x1 vector with the logical values of each hall sensor.
+- Halls: 3x1 vector with the logical values of each hall sensor.
   - hall1: active between 300 and 120 degrees
   - hall2: active between 60 and 240 degrees
   - hall3: active between 180 and 360 degrees
