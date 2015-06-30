@@ -26,7 +26,7 @@ Simulates a brushless direct-current motor.
 - _Tl_: Load torque applied on the shaft of the motor. [N.m]
 
 ### Outputs
-- _Theta_m_: Angular position of the rotor [radians]
+- _theta_m_: Angular position of the rotor [radians]
 - _w_m_: Angular velocity of the rotor [radians/second]
 - _internal_: Vector of other internal variables of the simulator:
   - _Correntes_: Vector [3x1] of the currents in all phases:
